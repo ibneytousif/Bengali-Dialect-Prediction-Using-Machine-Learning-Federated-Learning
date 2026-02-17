@@ -1,8 +1,8 @@
 # 🗣️ Bengali Dialect Prediction Using Machine Learning & Federated Learning
 
-> **Course:** CSE449 — Distributed, Parallel, and HPC  
+> **Course:** Distributed, Parallel, and HPC  
 > **Institution:** BRAC University, Department of Computer Science  
-> **Author:** Ibney Tousif Rupom (ID: 20241003, Section: 1)  
+> **Author:** Ibney Tousif Rupom 
 > **Date:** August 2025
 
 ---
